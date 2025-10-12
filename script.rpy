@@ -96,21 +96,16 @@ label start:
     hide finn neutral
 
     j "{i}I forgot what I was saying when I watched him hop off the desk. I thought he was finally just going to sit down normally.{/i}"
+
+    show january shocked at centre
+
     j "{i}Not even close.{/i}"
     
-    show january shocked
-
     j "What... What are you doing? Finn?"
     j "{i}I watched as he climbed... really clumsily... on top of the desk.{/i}"
 
-    show january shocked at left
-    show finn clapping his hands at right
-
     j "{i}Nothing made any sense at the time. I asked him what was wrong, and he got angry... Or confused?... Angrily confused?{/i}"
     j "{i}And then next thing I knew he was up on the desk clapping his hands like there were no consequences to his actions.{/i}"
-
-    hide finn clapping his hands
-    show january shocked at centre
 
     j "What are you doing?!"
 
@@ -262,7 +257,7 @@ label start:
 
     show january worried at left
 
-    j "Wait, where are you doing?"
+    j "Wait, where are you going?"
     f "Nowhere. It’s not like I can open doors anymore. I’ll wait outside for you."
 
     show finn neutral at right
