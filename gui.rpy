@@ -50,19 +50,17 @@ define gui.muted_color = '#e066a3'
 define gui.hover_muted_color = '#ea99c1'
 
 ## The colors used for dialogue and menu choice text.
-define gui.text_color = '#ffffff'
+define gui.text_color = '#904332'
 define gui.interface_text_color = '#404040'
-define gui.name_text_color = '#ffffff'
+define gui.name_text_color = '#904332'
 
-define gui.dialogue_text_outlines = [ (2, "#904332", 0, 0) ]
-define gui.dialogue_outline_scaling = "linear"
-define gui.name_text_outlines = [ (2, "#904332", 0, 0) ]
+define gui.name_text_outlines = [ (2, "#f3e6dd", 0, 0) ]
 define gui.name_outline_scaling = "linear"
 
 ## Fonts and Font Sizes ########################################################
 
 ## The font used for in-game text.
-define gui.text_font = "fonts/Gaegu-Regular.ttf"
+define gui.text_font = "fonts/Gaegu-Bold.ttf"
 
 ## The font used for character names.
 define gui.name_text_font = "fonts/Gaegu-Bold.ttf"
